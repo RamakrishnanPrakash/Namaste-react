@@ -1,0 +1,16 @@
+{
+  "name": "namaste-react",
+  "version": "1.0.0",
+  "description": "This is my learning app",
+  "license": "ISC",
+  "author": "Ramakrishnan",
+ 
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "parcel": "^2.16.1",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1"
+  }
+}
